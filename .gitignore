@@ -1,0 +1,17 @@
+
+.venv*/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+/exports/
+/cedr_models/
+/cedr_pilot_backup/
+/.cedr_synthesis.lock
+/synt_cedr_attempts.jsonl
+/synt_cedr_validation.jsonl
+/cedr_synthesis_errors.jsonl
+/cedr_synthesis_progress.json
+/данные.json
+/Данные.json
+/petr_cedr.json
+/cedr_final.json
