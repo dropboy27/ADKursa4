@@ -1,0 +1,11 @@
+{"error": "Генератор вернул неверные номера строк", "run_id": "cedr_complete_v1"}
+{"error": "Генератор вернул неверные номера строк", "run_id": "cedr_4000_v1"}
+{"error": "Генератор вернул неверные номера строк", "run_id": "cedr_4000_v1"}
+{"error": "500 Server Error: Internal Server Error for url: http://localhost:11434/api/chat", "run_id": "cedr_4000_v1"}
+{"error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))", "run_id": "cedr_4000_v1"}
+{"error": "Unterminated string starting at: line 1 column 414 (char 413)", "run_id": "cedr_4000_v1"}
+{"error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))", "run_id": "cedr_4000_v1"}
+{"error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))", "run_id": "cedr_4000_v1"}
+{"error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))", "run_id": "cedr_4000_v1"}
+{"error": "500 Server Error: Internal Server Error for url: http://localhost:11434/api/chat", "run_id": "cedr_4000_v1"}
+{"error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))", "run_id": "cedr_4000_v1"}
