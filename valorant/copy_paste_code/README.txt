@@ -1,0 +1,1 @@
+Источник — Valorant v3, daniels-magonis-0pjzx, https://universe.roboflow.com/daniels-magonis-0pjzx/valorant-9ufcp/dataset/3, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/. Изменения включают вырезание объекта, масштабирование, коррекцию яркости, наложение и дополнение разметки YOLO.

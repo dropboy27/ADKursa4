@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+pillow
+matplotlib
+pyyaml
+scikit-learn>=1.2
+ipykernel
+ultralytics==8.3.253
+pytorch-fid==0.3.0

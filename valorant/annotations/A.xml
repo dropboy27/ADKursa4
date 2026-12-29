@@ -1,0 +1,868 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <image id="0" name="ascent_r_0001.png" width="416" height="416">
+    <box label="enemy" xtl="201.39" ytl="206.27" xbr="207.31" ybr="225.43" />
+  </image>
+  <image id="1" name="ascent_r_0002.png" width="416" height="416">
+    <box label="enemy" xtl="202.09" ytl="202.43" xbr="208.36" ybr="221.94" />
+  </image>
+  <image id="2" name="ascent_r_0003.png" width="416" height="416" />
+  <image id="3" name="ascent_r_0004.png" width="416" height="416">
+    <box label="enemy" xtl="168.29" ytl="205.92" xbr="178.74" ybr="240.41" />
+  </image>
+  <image id="4" name="ascent_r_0005.png" width="416" height="416">
+    <box label="enemy" xtl="167.59" ytl="204.87" xbr="178.74" ybr="241.11" />
+    <box label="dropped spike" xtl="127.18" ytl="246.33" xbr="144.95" ybr="260.27" />
+  </image>
+  <image id="5" name="ascent_r_0006.png" width="416" height="416">
+    <box label="enemy" xtl="192.70" ytl="209.05" xbr="206.60" ybr="244.60" />
+    <box label="dropped spike" xtl="189.89" ytl="246.33" xbr="204.49" ybr="259.25" />
+  </image>
+  <image id="6" name="ascent_r_0007.png" width="416" height="416">
+    <box label="dropped spike" xtl="228.56" ytl="256.09" xbr="243.20" ybr="274.21" />
+    <box label="enemy" xtl="176.65" ytl="212.54" xbr="191.28" ybr="265.50" />
+  </image>
+  <image id="7" name="ascent_r_0008.png" width="416" height="416">
+    <box label="dropped spike" xtl="227.17" ytl="245.29" xbr="241.11" ybr="258.88" />
+  </image>
+  <image id="8" name="ascent_r_0009.png" width="416" height="416">
+    <box label="dropped spike" xtl="104.53" ytl="255.04" xbr="124.04" ybr="271.07" />
+  </image>
+  <image id="9" name="ascent_r_0010.png" width="416" height="416">
+    <box label="dropped spike" xtl="83.63" ytl="268.28" xbr="101.74" ybr="288.84" />
+  </image>
+  <image id="10" name="ascent_r_0011.png" width="416" height="416">
+    <box label="enemy" xtl="355.40" ytl="162.37" xbr="388.14" ybr="234.49" />
+    <box label="dropped spike" xtl="93.03" ytl="267.24" xbr="123.34" ybr="295.46" />
+  </image>
+  <image id="11" name="ascent_r_0012.png" width="416" height="416">
+    <box label="dropped spike" xtl="17.43" ytl="332.74" xbr="81.19" ybr="385.70" />
+    <box label="enemy" xtl="191.28" ytl="204.52" xbr="206.96" ybr="243.55" />
+  </image>
+  <image id="12" name="ascent_r_0013.png" width="416" height="416">
+    <box label="enemy" xtl="157.84" ytl="217.07" xbr="173.17" ybr="268.63" />
+    <box label="dropped spike" xtl="143.90" ytl="347.72" xbr="178.05" ybr="387.09" />
+  </image>
+  <image id="13" name="ascent_r_0014.png" width="416" height="416">
+    <box label="enemy" xtl="209.40" ytl="226.13" xbr="221.25" ybr="255.74" />
+  </image>
+  <image id="14" name="ascent_r_0015.png" width="416" height="416">
+    <box label="enemy" xtl="204.87" ytl="202.43" xbr="214.28" ybr="225.43" />
+  </image>
+  <image id="15" name="ascent_r_0016.png" width="416" height="416">
+    <box label="enemy" xtl="196.51" ytl="199.99" xbr="205.57" ybr="222.64" />
+  </image>
+  <image id="16" name="ascent_r_0017.png" width="416" height="416">
+    <box label="enemy" xtl="214.98" ytl="200.34" xbr="224.38" ybr="229.26" />
+  </image>
+  <image id="17" name="ascent_r_0018.png" width="416" height="416" />
+  <image id="18" name="ascent_r_0019.png" width="416" height="416">
+    <box label="enemy" xtl="203.83" ytl="210.80" xbr="211.84" ybr="232.40" />
+  </image>
+  <image id="19" name="ascent_r_0020.png" width="416" height="416">
+    <box label="enemy" xtl="202.43" ytl="206.96" xbr="214.98" ybr="226.47" />
+  </image>
+  <image id="20" name="ascent_r_0021.png" width="416" height="416">
+    <box label="enemy" xtl="220.55" ytl="204.87" xbr="229.26" ybr="239.36" />
+    <box label="planted spike" xtl="158.53" ytl="207.31" xbr="165.85" ybr="221.60" />
+  </image>
+  <image id="21" name="ascent_r_0022.png" width="416" height="416">
+    <box label="enemy" xtl="152.26" ytl="190.24" xbr="168.64" ybr="233.09" />
+    <box label="planted spike" xtl="198.60" ytl="209.75" xbr="210.80" ybr="231.00" />
+  </image>
+  <image id="22" name="ascent_r_0023.png" width="416" height="416">
+    <box label="planted spike" xtl="159.20" ytl="217.07" xbr="172.82" ybr="238.30" />
+    <box label="enemy" xtl="201.74" ytl="201.39" xbr="211.14" ybr="231.70" />
+  </image>
+  <image id="23" name="ascent_r_0024.png" width="416" height="416">
+    <box label="enemy" xtl="97.21" ytl="226.13" xbr="120.56" ybr="286.75" />
+    <box label="planted spike" xtl="213.58" ytl="269.33" xbr="222.99" ybr="292.32" />
+  </image>
+  <image id="24" name="ascent_r_0025.png" width="416" height="416">
+    <box label="planted spike" xtl="187.80" ytl="255.04" xbr="199.30" ybr="284.31" />
+  </image>
+  <image id="25" name="ascent_r_0026.png" width="416" height="416">
+    <box label="planted spike" xtl="182.92" ytl="256.09" xbr="196.86" ybr="284.66" />
+  </image>
+  <image id="26" name="ascent_r_0027.png" width="416" height="416">
+    <box label="enemy" xtl="166.55" ytl="206.61" xbr="180.14" ybr="248.08" />
+    <box label="planted spike" xtl="375.24" ytl="209.40" xbr="400.33" ybr="263.06" />
+  </image>
+  <image id="27" name="ascent_r_0028.png" width="416" height="416">
+    <box label="planted spike" xtl="88.50" ytl="294.07" xbr="112.54" ybr="350.86" />
+  </image>
+  <image id="28" name="ascent_r_0029.png" width="416" height="416">
+    <box label="enemy" xtl="197.90" ytl="203.13" xbr="208.36" ybr="240.76" />
+  </image>
+  <image id="29" name="ascent_r_0030.png" width="416" height="416">
+    <box label="enemy" xtl="185.01" ytl="207.31" xbr="198.60" ybr="242.15" />
+  </image>
+  <image id="30" name="ascent_r_0031.png" width="416" height="416">
+    <box label="enemy" xtl="142.16" ytl="217.42" xbr="156.44" ybr="245.98" />
+    <box label="planted spike" xtl="218.11" ytl="304.17" xbr="232.05" ybr="337.62" />
+  </image>
+  <image id="31" name="ascent_r_0032.png" width="416" height="416">
+    <box label="enemy" xtl="193.03" ytl="204.52" xbr="202.43" ybr="228.91" />
+  </image>
+  <image id="32" name="ascent_r_0033.png" width="416" height="416">
+    <box label="enemy" xtl="221.60" ytl="204.87" xbr="232.05" ybr="232.75" />
+    <box label="dropped spike" xtl="177.70" ytl="228.91" xbr="192.68" ybr="240.06" />
+  </image>
+  <image id="33" name="ascent_r_0034.png" width="416" height="416">
+    <box label="dropped spike" xtl="171.08" ytl="228.56" xbr="186.41" ybr="241.11" />
+    <box label="enemy" xtl="212.89" ytl="202.09" xbr="224.38" ybr="233.79" />
+  </image>
+  <image id="34" name="ascent_r_0035.png" width="416" height="416">
+    <box label="dropped spike" xtl="157.84" ytl="228.56" xbr="173.86" ybr="243.55" />
+    <box label="enemy" xtl="234.14" ytl="190.24" xbr="250.51" ybr="245.64" />
+  </image>
+  <image id="35" name="ascent_r_0036.png" width="416" height="416">
+    <box label="enemy" xtl="381.52" ytl="239.36" xbr="408.34" ybr="324.38" />
+  </image>
+  <image id="36" name="ascent_r_0037.png" width="416" height="416" />
+  <image id="37" name="ascent_r_0038.png" width="416" height="416">
+    <box label="dropped spike" xtl="224.73" ytl="310.09" xbr="248.42" ybr="339.01" />
+  </image>
+  <image id="38" name="ascent_r_0039.png" width="416" height="416">
+    <box label="enemy" xtl="368.28" ytl="225.08" xbr="393.00" ybr="275.30" />
+  </image>
+  <image id="39" name="ascent_r_0040.png" width="416" height="416">
+    <box label="dropped spike" xtl="206.27" ytl="232.05" xbr="220.90" ybr="246.33" />
+    <box label="enemy" xtl="218.81" ytl="203.13" xbr="227.52" ybr="231.35" />
+  </image>
+  <image id="40" name="ascent_r_0041.png" width="416" height="416">
+    <box label="dropped spike" xtl="205.57" ytl="234.14" xbr="221.25" ybr="248.42" />
+    <box label="enemy" xtl="189.54" ytl="208.36" xbr="201.39" ybr="233.09" />
+  </image>
+  <image id="41" name="ascent_r_0042.png" width="416" height="416">
+    <box label="enemy" xtl="186.76" ytl="183.62" xbr="201.04" ybr="229.61" />
+    <box label="dropped spike" xtl="227.87" ytl="229.26" xbr="244.90" ybr="242.80" />
+  </image>
+  <image id="42" name="ascent_r_0043.png" width="416" height="416" />
+  <image id="43" name="ascent_r_0044.png" width="416" height="416">
+    <box label="enemy" xtl="184.32" ytl="173.17" xbr="241.11" ybr="372.11" />
+  </image>
+  <image id="44" name="ascent_r_0045.png" width="416" height="416">
+    <box label="enemy" xtl="201.39" ytl="162.72" xbr="219.16" ybr="253.65" />
+  </image>
+  <image id="45" name="ascent_r_0046.png" width="416" height="416">
+    <box label="enemy" xtl="201.74" ytl="202.43" xbr="214.63" ybr="249.82" />
+  </image>
+  <image id="46" name="ascent_r_0047.png" width="416" height="416">
+    <box label="enemy" xtl="188.15" ytl="200.69" xbr="201.74" ybr="245.64" />
+  </image>
+  <image id="47" name="ascent_r_0048.png" width="416" height="416">
+    <box label="enemy" xtl="175.26" ytl="233.09" xbr="198.95" ybr="295.46" />
+  </image>
+  <image id="48" name="ascent_r_0049.png" width="416" height="416">
+    <box label="enemy" xtl="203.48" ytl="223.69" xbr="219.51" ybr="304.87" />
+  </image>
+  <image id="49" name="ascent_r_0050.png" width="416" height="416">
+    <box label="enemy" xtl="189.54" ytl="158.88" xbr="204.87" ybr="229.96" />
+  </image>
+  <image id="50" name="ascent_r_0051.png" width="416" height="416">
+    <box label="planted spike" xtl="2.45" ytl="247.38" xbr="24.75" ybr="287.10" />
+    <box label="enemy" xtl="199.99" ytl="202.43" xbr="218.81" ybr="254.69" />
+  </image>
+  <image id="51" name="ascent_r_0052.png" width="416" height="416">
+    <box label="planted spike" xtl="79.79" ytl="236.58" xbr="97.21" ybr="264.45" />
+    <box label="enemy" xtl="200.69" ytl="202.43" xbr="214.63" ybr="252.26" />
+  </image>
+  <image id="52" name="ascent_r_0053.png" width="416" height="416">
+    <box label="planted spike" xtl="110.45" ytl="240.76" xbr="124.04" ybr="264.45" />
+  </image>
+  <image id="53" name="ascent_r_0054.png" width="416" height="416">
+    <box label="enemy" xtl="175.26" ytl="201.74" xbr="183.97" ybr="235.18" />
+    <box label="planted spike" xtl="127.87" ytl="231.70" xbr="140.77" ybr="256.09" />
+  </image>
+  <image id="54" name="ascent_r_0055.png" width="416" height="416">
+    <box label="planted spike" xtl="183.62" ytl="231.35" xbr="197.90" ybr="259.57" />
+    <box label="enemy" xtl="201.74" ytl="198.25" xbr="215.32" ybr="243.89" />
+  </image>
+  <image id="55" name="ascent_r_0056.png" width="416" height="416">
+    <box label="planted spike" xtl="200.34" ytl="228.91" xbr="210.10" ybr="247.73" />
+  </image>
+  <image id="56" name="ascent_r_0057.png" width="416" height="416">
+    <box label="enemy" xtl="213.23" ytl="183.27" xbr="234.84" ybr="229.96" />
+    <box label="planted spike" xtl="66.21" ytl="285.70" xbr="80.10" ybr="315.70" />
+  </image>
+  <image id="57" name="ascent_r_0058.png" width="416" height="416">
+    <box label="enemy" xtl="195.12" ytl="201.74" xbr="219.85" ybr="261.66" />
+    <box label="planted spike" xtl="338.66" ytl="255.04" xbr="358.52" ybr="290.93" />
+  </image>
+  <image id="58" name="ascent_r_0059.png" width="416" height="416">
+    <box label="planted spike" xtl="351.20" ytl="246.33" xbr="370.72" ybr="281.17" />
+  </image>
+  <image id="59" name="ascent_r_0060.png" width="416" height="416">
+    <box label="teammate" xtl="294.07" ytl="217.42" xbr="306.96" ybr="248.77" />
+  </image>
+  <image id="60" name="ascent_r_0061.png" width="416" height="416">
+    <box label="teammate" xtl="205.57" ytl="222.99" xbr="215.32" ybr="252.95" />
+  </image>
+  <image id="61" name="ascent_r_0062.png" width="416" height="416">
+    <box label="teammate" xtl="228.22" ytl="237.27" xbr="239.71" ybr="289.88" />
+  </image>
+  <image id="62" name="ascent_r_0063.png" width="416" height="416">
+    <box label="teammate" xtl="308.70" ytl="224.03" xbr="323.33" ybr="265.84" />
+  </image>
+  <image id="63" name="ascent_r_0064.png" width="416" height="416">
+    <box label="teammate" xtl="112.89" ytl="245.29" xbr="133.80" ybr="292.67" />
+  </image>
+  <image id="64" name="ascent_r_0065.png" width="416" height="416">
+    <box label="teammate" xtl="77.01" ytl="265.50" xbr="100.35" ybr="362.70" />
+  </image>
+  <image id="65" name="ascent_r_0066.png" width="416" height="416">
+    <box label="teammate" xtl="187.80" ytl="213.58" xbr="206.61" ybr="281.17" />
+  </image>
+  <image id="66" name="bind_r_0001.png" width="416" height="416">
+    <box label="enemy" xtl="205.22" ytl="205.57" xbr="211.49" ybr="223.34" />
+  </image>
+  <image id="67" name="bind_r_0002.png" width="416" height="416">
+    <box label="enemy" xtl="210.10" ytl="201.74" xbr="217.07" ybr="223.69" />
+  </image>
+  <image id="68" name="bind_r_0003.png" width="416" height="416">
+    <box label="dropped spike" xtl="150.20" ytl="243.89" xbr="162.71" ybr="254.70" />
+    <box label="enemy" xtl="208.01" ytl="199.30" xbr="217.42" ybr="231.35" />
+  </image>
+  <image id="69" name="bind_r_0004.png" width="416" height="416">
+    <box label="dropped spike" xtl="198.25" ytl="237.27" xbr="206.96" ybr="245.29" />
+    <box label="enemy" xtl="195.47" ytl="203.48" xbr="203.48" ybr="226.13" />
+  </image>
+  <image id="70" name="bind_r_0005.png" width="416" height="416">
+    <box label="enemy" xtl="225.78" ytl="193.03" xbr="238.32" ybr="241.80" />
+    <box label="dropped spike" xtl="152.61" ytl="257.48" xbr="165.50" ybr="271.07" />
+  </image>
+  <image id="71" name="bind_r_0006.png" width="416" height="416">
+    <box label="enemy" xtl="181.18" ytl="204.87" xbr="205.22" ybr="270.72" />
+  </image>
+  <image id="72" name="bind_r_0007.png" width="416" height="416">
+    <box label="dropped spike" xtl="210.45" ytl="242.15" xbr="219.51" ybr="252.95" />
+    <box label="enemy" xtl="130.66" ytl="206.96" xbr="146.34" ybr="256.44" />
+  </image>
+  <image id="73" name="bind_r_0008.png" width="416" height="416">
+    <box label="enemy" xtl="181.53" ytl="196.51" xbr="201.74" ybr="267.24" />
+    <box label="dropped spike" xtl="132.06" ytl="265.84" xbr="147.04" ybr="278.39" />
+  </image>
+  <image id="74" name="bind_r_0009.png" width="416" height="416">
+    <box label="dropped spike" xtl="216.37" ytl="231.35" xbr="223.69" ybr="239.71" />
+    <box label="enemy" xtl="195.81" ytl="202.78" xbr="206.96" ybr="236.93" />
+  </image>
+  <image id="75" name="bind_r_0010.png" width="416" height="416">
+    <box label="enemy" xtl="198.25" ytl="200.69" xbr="205.57" ybr="220.90" />
+    <box label="planted spike" xtl="197.21" ytl="213.23" xbr="202.78" ybr="223.34" />
+  </image>
+  <image id="76" name="bind_r_0011.png" width="416" height="416">
+    <box label="planted spike" xtl="196.86" ytl="216.37" xbr="202.09" ybr="225.43" />
+    <box label="enemy" xtl="205.22" ytl="201.74" xbr="211.14" ybr="219.51" />
+  </image>
+  <image id="77" name="bind_r_0012.png" width="416" height="416">
+    <box label="enemy" xtl="193.72" ytl="199.60" xbr="200.69" ybr="220.55" />
+    <box label="planted spike" xtl="199.65" ytl="217.07" xbr="205.22" ybr="228.91" />
+  </image>
+  <image id="78" name="bind_r_0013.png" width="416" height="416">
+    <box label="planted spike" xtl="198.60" ytl="221.60" xbr="204.18" ybr="234.49" />
+    <box label="enemy" xtl="218.11" ytl="202.09" xbr="225.78" ybr="225.78" />
+  </image>
+  <image id="79" name="bind_r_0014.png" width="416" height="416">
+    <box label="planted spike" xtl="204.52" ytl="234.84" xbr="212.19" ybr="254.69" />
+  </image>
+  <image id="80" name="bind_r_0015.png" width="416" height="416">
+    <box label="enemy" xtl="194.77" ytl="208.36" xbr="202.09" ybr="236.93" />
+    <box label="planted spike" xtl="208.01" ytl="227.17" xbr="215.67" ybr="245.29" />
+  </image>
+  <image id="81" name="bind_r_0016.png" width="416" height="416">
+    <box label="planted spike" xtl="228.56" ytl="224.03" xbr="233.79" ybr="240.76" />
+    <box label="enemy" xtl="202.78" ytl="197.56" xbr="210.80" ybr="220.55" />
+  </image>
+  <image id="82" name="bind_r_0017.png" width="416" height="416">
+    <box label="enemy" xtl="190.59" ytl="175.95" xbr="198.25" ybr="198.25" />
+    <box label="planted spike" xtl="205.92" ytl="203.83" xbr="212.54" ybr="220.20" />
+  </image>
+  <image id="83" name="bind_r_0018.png" width="416" height="416">
+    <box label="planted spike" xtl="214.63" ytl="255.74" xbr="229.96" ybr="301.73" />
+    <box label="enemy" xtl="188.50" ytl="209.40" xbr="202.09" ybr="259.22" />
+  </image>
+  <image id="84" name="bind_r_0019.png" width="416" height="416">
+    <box label="enemy" xtl="175.95" ytl="192.68" xbr="192.68" ybr="253.65" />
+    <box label="planted spike" xtl="208.70" ytl="251.91" xbr="227.52" ybr="302.78" />
+  </image>
+  <image id="85" name="bind_r_0020.png" width="416" height="416">
+    <box label="planted spike" xtl="187.10" ytl="249.12" xbr="201.04" ybr="285.01" />
+    <box label="enemy" xtl="190.94" ytl="201.39" xbr="201.04" ybr="243.55" />
+  </image>
+  <image id="86" name="bind_r_0021.png" width="416" height="416">
+    <box label="enemy" xtl="178.05" ytl="212.54" xbr="187.45" ybr="245.64" />
+    <box label="planted spike" xtl="160.62" ytl="234.49" xbr="168.29" ybr="251.91" />
+  </image>
+  <image id="87" name="bind_r_0022.png" width="416" height="416" />
+  <image id="88" name="bind_r_0023.png" width="416" height="416" />
+  <image id="89" name="bind_r_0024.png" width="416" height="416">
+    <box label="enemy" xtl="201.04" ytl="205.57" xbr="209.40" ybr="231.70" />
+  </image>
+  <image id="90" name="bind_r_0025.png" width="416" height="416">
+    <box label="dropped spike" xtl="185.36" ytl="196.16" xbr="194.42" ybr="205.22" />
+    <box label="enemy" xtl="194.07" ytl="193.38" xbr="211.49" ybr="238.32" />
+  </image>
+  <image id="91" name="bind_r_0026.png" width="416" height="416">
+    <box label="dropped spike" xtl="210.45" ytl="218.11" xbr="218.81" ybr="226.82" />
+    <box label="enemy" xtl="97.56" ytl="211.84" xbr="111.15" ybr="260.97" />
+  </image>
+  <image id="92" name="bind_r_0027.png" width="416" height="416">
+    <box label="enemy" xtl="183.62" ytl="196.16" xbr="194.77" ybr="236.58" />
+    <box label="dropped spike" xtl="232.75" ytl="225.08" xbr="241.80" ybr="232.75" />
+  </image>
+  <image id="93" name="bind_r_0028.png" width="416" height="416">
+    <box label="dropped spike" xtl="204.87" ytl="228.91" xbr="213.93" ybr="239.02" />
+  </image>
+  <image id="94" name="bind_r_0029.png" width="416" height="416">
+    <box label="dropped spike" xtl="203.48" ytl="242.15" xbr="214.98" ybr="255.74" />
+  </image>
+  <image id="95" name="bind_r_0030.png" width="416" height="416" />
+  <image id="96" name="bind_r_0031.png" width="416" height="416">
+    <box label="enemy" xtl="109.06" ytl="195.12" xbr="137.63" ybr="344.93" />
+  </image>
+  <image id="97" name="bind_r_0032.png" width="416" height="416">
+    <box label="enemy" xtl="186.41" ytl="200.69" xbr="196.86" ybr="249.12" />
+    <box label="dropped spike" xtl="234.84" ytl="232.75" xbr="242.50" ybr="242.15" />
+  </image>
+  <image id="98" name="bind_r_0033.png" width="416" height="416">
+    <box label="dropped spike" xtl="216.37" ytl="232.05" xbr="224.73" ybr="240.06" />
+    <box label="enemy" xtl="199.99" ytl="206.27" xbr="207.66" ybr="237.62" />
+  </image>
+  <image id="99" name="bind_r_0034.png" width="416" height="416">
+    <box label="dropped spike" xtl="206.61" ytl="227.87" xbr="216.02" ybr="237.27" />
+  </image>
+  <image id="100" name="bind_r_0035.png" width="416" height="416">
+    <box label="enemy" xtl="255.04" ytl="113.59" xbr="264.80" ybr="147.73" />
+  </image>
+  <image id="101" name="bind_r_0036.png" width="416" height="416">
+    <box label="enemy" xtl="203.13" ytl="195.47" xbr="211.14" ybr="228.22" />
+  </image>
+  <image id="102" name="bind_r_0037.png" width="416" height="416">
+    <box label="enemy" xtl="283.61" ytl="149.82" xbr="293.40" ybr="184.30" />
+    <box label="dropped spike" xtl="172.82" ytl="259.22" xbr="183.97" ybr="273.51" />
+  </image>
+  <image id="103" name="bind_r_0038.png" width="416" height="416">
+    <box label="dropped spike" xtl="115.68" ytl="312.18" xbr="130.66" ybr="326.47" />
+  </image>
+  <image id="104" name="bind_r_0039.png" width="416" height="416">
+    <box label="dropped spike" xtl="130.66" ytl="311.83" xbr="143.90" ybr="329.95" />
+  </image>
+  <image id="105" name="bind_r_0040.png" width="416" height="416">
+    <box label="enemy" xtl="201.74" ytl="198.95" xbr="210.80" ybr="227.87" />
+    <box label="dropped spike" xtl="198.25" ytl="285.70" xbr="209.75" ybr="302.43" />
+  </image>
+  <image id="106" name="bind_r_0041.png" width="416" height="416">
+    <box label="enemy" xtl="205.22" ytl="205.92" xbr="219.85" ybr="250.51" />
+  </image>
+  <image id="107" name="bind_r_0042.png" width="416" height="416">
+    <box label="enemy" xtl="214.98" ytl="193.03" xbr="224.73" ybr="218.11" />
+    <box label="planted spike" xtl="186.76" ytl="215.67" xbr="193.72" ybr="229.61" />
+  </image>
+  <image id="108" name="bind_r_0043.png" width="416" height="416">
+    <box label="enemy" xtl="207.31" ytl="205.57" xbr="216.72" ybr="234.84" />
+    <box label="planted spike" xtl="163.06" ytl="226.47" xbr="169.68" ybr="241.11" />
+  </image>
+  <image id="109" name="bind_r_0044.png" width="416" height="416">
+    <box label="enemy" xtl="196.51" ytl="194.07" xbr="210.10" ybr="229.96" />
+    <box label="planted spike" xtl="249.47" ytl="210.80" xbr="257.13" ybr="225.43" />
+  </image>
+  <image id="110" name="bind_r_0045.png" width="416" height="416">
+    <box label="enemy" xtl="186.06" ytl="215.67" xbr="194.07" ybr="235.88" />
+    <box label="planted spike" xtl="203.83" ytl="228.91" xbr="209.05" ybr="242.50" />
+  </image>
+  <image id="111" name="bind_r_0046.png" width="416" height="416">
+    <box label="enemy" xtl="405.56" ytl="205.57" xbr="416.00" ybr="244.94" />
+    <box label="planted spike" xtl="196.51" ytl="219.51" xbr="204.18" ybr="238.67" />
+  </image>
+  <image id="112" name="bind_r_0047.png" width="416" height="416">
+    <box label="planted spike" xtl="231.70" ytl="215.67" xbr="239.71" ybr="237.62" />
+    <box label="enemy" xtl="198.60" ytl="191.28" xbr="216.72" ybr="285.35" />
+  </image>
+  <image id="113" name="bind_r_0048.png" width="416" height="416">
+    <box label="planted spike" xtl="212.54" ytl="232.75" xbr="223.34" ybr="262.01" />
+  </image>
+  <image id="114" name="bind_r_0049.png" width="416" height="416">
+    <box label="enemy" xtl="197.56" ytl="202.78" xbr="208.01" ybr="247.03" />
+    <box label="planted spike" xtl="180.48" ytl="238.67" xbr="192.33" ybr="273.86" />
+  </image>
+  <image id="115" name="bind_r_0050.png" width="416" height="416">
+    <box label="planted spike" xtl="184.66" ytl="225.78" xbr="191.98" ybr="248.42" />
+    <box label="enemy" xtl="184.32" ytl="186.41" xbr="193.72" ybr="215.32" />
+  </image>
+  <image id="116" name="bind_r_0051.png" width="416" height="416">
+    <box label="teammate" xtl="198.95" ytl="201.74" xbr="208.36" ybr="233.44" />
+  </image>
+  <image id="117" name="bind_r_0052.png" width="416" height="416">
+    <box label="teammate" xtl="200.34" ytl="203.48" xbr="210.80" ybr="245.98" />
+  </image>
+  <image id="118" name="bind_r_0053.png" width="416" height="416">
+    <box label="teammate" xtl="212.19" ytl="203.48" xbr="223.34" ybr="242.85" />
+  </image>
+  <image id="119" name="bind_r_0054.png" width="416" height="416">
+    <box label="teammate" xtl="184.66" ytl="201.39" xbr="195.47" ybr="237.97" />
+  </image>
+  <image id="120" name="bind_r_0055.png" width="416" height="416">
+    <box label="teammate" xtl="188.15" ytl="222.99" xbr="195.47" ybr="249.82" />
+  </image>
+  <image id="121" name="bind_r_0056.png" width="416" height="416">
+    <box label="teammate" xtl="132.75" ytl="205.22" xbr="141.11" ybr="228.22" />
+  </image>
+  <image id="122" name="bind_r_0057.png" width="416" height="416">
+    <box label="teammate" xtl="81.19" ytl="212.54" xbr="92.34" ybr="249.47" />
+  </image>
+  <image id="123" name="bind_r_0058.png" width="416" height="416">
+    <box label="teammate" xtl="351.20" ytl="226.12" xbr="378.40" ybr="274.55" />
+  </image>
+  <image id="124" name="bind_r_0059.png" width="416" height="416">
+    <box label="teammate" xtl="382.21" ytl="213.23" xbr="405.21" ybr="307.30" />
+  </image>
+  <image id="125" name="bind_r_0060.png" width="416" height="416">
+    <box label="teammate" xtl="155.05" ytl="198.60" xbr="171.08" ybr="283.96" />
+  </image>
+  <image id="126" name="bind_r_0061.png" width="416" height="416">
+    <box label="teammate" xtl="167.94" ytl="248.42" xbr="198.25" ybr="376.29" />
+  </image>
+  <image id="127" name="breeze_r_0001.png" width="416" height="416">
+    <box label="enemy" xtl="198.60" ytl="205.22" xbr="205.22" ybr="219.85" />
+  </image>
+  <image id="128" name="breeze_r_0002.png" width="416" height="416">
+    <box label="enemy" xtl="203.83" ytl="203.83" xbr="211.14" ybr="219.85" />
+  </image>
+  <image id="129" name="breeze_r_0003.png" width="416" height="416">
+    <box label="enemy" xtl="198.60" ytl="204.87" xbr="205.92" ybr="220.90" />
+  </image>
+  <image id="130" name="breeze_r_0004.png" width="416" height="416" />
+  <image id="131" name="breeze_r_0005.png" width="416" height="416" />
+  <image id="132" name="breeze_r_0006.png" width="416" height="416">
+    <box label="dropped spike" xtl="218.46" ytl="214.98" xbr="225.43" ybr="222.64" />
+  </image>
+  <image id="133" name="breeze_r_0007.png" width="416" height="416">
+    <box label="enemy" xtl="200.34" ytl="207.66" xbr="209.05" ybr="240.76" />
+  </image>
+  <image id="134" name="breeze_r_0008.png" width="416" height="416">
+    <box label="enemy" xtl="208.36" ytl="203.48" xbr="217.07" ybr="242.15" />
+  </image>
+  <image id="135" name="breeze_r_0009.png" width="416" height="416">
+    <box label="dropped spike" xtl="202.78" ytl="216.72" xbr="212.89" ybr="230.31" />
+    <box label="enemy" xtl="79.10" ytl="204.87" xbr="98.96" ybr="285.01" />
+  </image>
+  <image id="136" name="breeze_r_0010.png" width="416" height="416">
+    <box label="enemy" xtl="237.27" ytl="198.60" xbr="251.91" ybr="266.54" />
+  </image>
+  <image id="137" name="breeze_r_0011.png" width="416" height="416">
+    <box label="enemy" xtl="306.96" ytl="204.18" xbr="321.94" ybr="262.36" />
+    <box label="dropped spike" xtl="70.04" ytl="219.16" xbr="92.68" ybr="241.11" />
+  </image>
+  <image id="138" name="breeze_r_0012.png" width="416" height="416">
+    <box label="enemy" xtl="210.10" ytl="214.98" xbr="223.69" ybr="279.08" />
+    <box label="dropped spike" xtl="121.60" ytl="244.59" xbr="135.89" ybr="263.41" />
+  </image>
+  <image id="139" name="breeze_r_0013.png" width="416" height="416">
+    <box label="dropped spike" xtl="187.10" ytl="218.81" xbr="195.47" ybr="228.91" />
+    <box label="enemy" xtl="203.48" ytl="208.36" xbr="210.80" ybr="230.31" />
+  </image>
+  <image id="140" name="breeze_r_0014.png" width="416" height="416">
+    <box label="dropped spike" xtl="178.05" ytl="221.60" xbr="186.06" ybr="231.35" />
+    <box label="enemy" xtl="203.48" ytl="208.36" xbr="212.19" ybr="232.40" />
+  </image>
+  <image id="141" name="breeze_r_0015.png" width="416" height="416">
+    <box label="enemy" xtl="170.38" ytl="186.76" xbr="181.18" ybr="218.46" />
+    <box label="dropped spike" xtl="178.05" ytl="206.96" xbr="186.41" ybr="218.11" />
+  </image>
+  <image id="142" name="breeze_r_0016.png" width="416" height="416">
+    <box label="enemy" xtl="147.73" ytl="198.60" xbr="159.23" ybr="245.98" />
+  </image>
+  <image id="143" name="breeze_r_0017.png" width="416" height="416">
+    <box label="enemy" xtl="203.83" ytl="202.78" xbr="208.01" ybr="214.63" />
+    <box label="planted spike" xtl="196.51" ytl="216.37" xbr="201.74" ybr="227.17" />
+  </image>
+  <image id="144" name="breeze_r_0018.png" width="416" height="416">
+    <box label="planted spike" xtl="204.87" ytl="222.29" xbr="209.40" ybr="233.79" />
+  </image>
+  <image id="145" name="breeze_r_0019.png" width="416" height="416" />
+  <image id="146" name="breeze_r_0020.png" width="416" height="416">
+    <box label="planted spike" xtl="118.12" ytl="264.10" xbr="133.45" ybr="300.68" />
+  </image>
+  <image id="147" name="breeze_r_0021.png" width="416" height="416">
+    <box label="planted spike" xtl="208.01" ytl="236.58" xbr="218.81" ybr="267.59" />
+    <box label="enemy" xtl="321.24" ytl="204.18" xbr="333.78" ybr="243.55" />
+  </image>
+  <image id="148" name="breeze_r_0022.png" width="416" height="416">
+    <box label="planted spike" xtl="51.92" ytl="251.91" xbr="74.22" ybr="297.20" />
+    <box label="enemy" xtl="203.83" ytl="207.31" xbr="214.63" ybr="245.29" />
+  </image>
+  <image id="149" name="breeze_r_0023.png" width="416" height="416">
+    <box label="enemy" xtl="206.27" ytl="207.31" xbr="217.07" ybr="246.33" />
+    <box label="planted spike" xtl="182.92" ytl="239.36" xbr="190.24" ybr="254.00" />
+  </image>
+  <image id="150" name="breeze_r_0024.png" width="416" height="416">
+    <box label="planted spike" xtl="185.71" ytl="240.76" xbr="192.68" ybr="259.92" />
+  </image>
+  <image id="151" name="breeze_r_0025.png" width="416" height="416">
+    <box label="planted spike" xtl="188.15" ytl="246.68" xbr="196.86" ybr="267.24" />
+    <box label="enemy" xtl="209.05" ytl="201.39" xbr="219.51" ybr="222.99" />
+  </image>
+  <image id="152" name="breeze_r_0026.png" width="416" height="416">
+    <box label="planted spike" xtl="187.80" ytl="242.50" xbr="197.90" ybr="263.41" />
+    <box label="enemy" xtl="198.60" ytl="210.80" xbr="207.31" ybr="234.84" />
+  </image>
+  <image id="153" name="breeze_r_0027.png" width="416" height="416">
+    <box label="planted spike" xtl="187.45" ytl="249.12" xbr="196.51" ybr="270.72" />
+    <box label="enemy" xtl="167.94" ytl="179.44" xbr="179.79" ybr="220.55" />
+  </image>
+  <image id="154" name="breeze_r_0028.png" width="416" height="416">
+    <box label="enemy" xtl="204.18" ytl="203.13" xbr="211.49" ybr="224.38" />
+  </image>
+  <image id="155" name="breeze_r_0029.png" width="416" height="416">
+    <box label="enemy" xtl="221.60" ytl="189.54" xbr="230.31" ybr="221.25" />
+  </image>
+  <image id="156" name="breeze_r_0030.png" width="416" height="416">
+    <box label="enemy" xtl="199.30" ytl="197.56" xbr="211.49" ybr="245.64" />
+    <box label="dropped spike" xtl="186.76" ytl="279.78" xbr="204.87" ybr="303.47" />
+  </image>
+  <image id="157" name="breeze_r_0031.png" width="416" height="416">
+    <box label="dropped spike" xtl="198.90" ytl="255.39" xbr="214.60" ybr="274.20" />
+    <box label="enemy" xtl="186.76" ytl="182.57" xbr="199.30" ybr="229.61" />
+  </image>
+  <image id="158" name="breeze_r_0032.png" width="416" height="416">
+    <box label="enemy" xtl="205.57" ytl="205.92" xbr="216.02" ybr="239.71" />
+    <box label="dropped spike" xtl="188.50" ytl="236.93" xbr="198.95" ybr="248.77" />
+  </image>
+  <image id="159" name="breeze_r_0033.png" width="416" height="416">
+    <box label="dropped spike" xtl="37.64" ytl="248.42" xbr="57.15" ybr="267.93" />
+  </image>
+  <image id="160" name="breeze_r_0034.png" width="416" height="416">
+    <box label="enemy" xtl="199.99" ytl="214.28" xbr="207.31" ybr="239.02" />
+    <box label="dropped spike" xtl="236.93" ytl="241.46" xbr="244.94" ybr="250.51" />
+  </image>
+  <image id="161" name="breeze_r_0035.png" width="416" height="416">
+    <box label="enemy" xtl="188.85" ytl="195.12" xbr="196.16" ybr="218.81" />
+    <box label="dropped spike" xtl="212.19" ytl="225.78" xbr="219.16" ybr="233.09" />
+  </image>
+  <image id="162" name="breeze_r_0036.png" width="416" height="416">
+    <box label="dropped spike" xtl="163.06" ytl="225.78" xbr="173.17" ybr="235.88" />
+    <box label="enemy" xtl="160.28" ytl="198.95" xbr="167.24" ybr="219.51" />
+  </image>
+  <image id="163" name="breeze_r_0037.png" width="416" height="416">
+    <box label="dropped spike" xtl="187.80" ytl="244.94" xbr="199.60" ybr="259.22" />
+    <box label="enemy" xtl="211.49" ytl="201.39" xbr="221.60" ybr="237.27" />
+  </image>
+  <image id="164" name="breeze_r_0038.png" width="416" height="416">
+    <box label="dropped spike" xtl="228.91" ytl="244.24" xbr="242.85" ybr="260.62" />
+    <box label="enemy" xtl="195.47" ytl="197.56" xbr="204.52" ybr="230.65" />
+  </image>
+  <image id="165" name="breeze_r_0039.png" width="416" height="416">
+    <box label="enemy" xtl="187.45" ytl="198.25" xbr="196.51" ybr="237.62" />
+  </image>
+  <image id="166" name="breeze_r_0040.png" width="416" height="416">
+    <box label="enemy" xtl="199.99" ytl="203.83" xbr="207.31" ybr="219.16" />
+  </image>
+  <image id="167" name="breeze_r_0041.png" width="416" height="416">
+    <box label="enemy" xtl="203.48" ytl="205.92" xbr="209.40" ybr="218.81" />
+    <box label="planted spike" xtl="211.14" ytl="211.84" xbr="217.42" ybr="219.16" />
+  </image>
+  <image id="168" name="breeze_r_0042.png" width="416" height="416">
+    <box label="planted spike" xtl="211.49" ytl="213.23" xbr="217.07" ybr="221.60" />
+    <box label="enemy" xtl="191.28" ytl="204.52" xbr="198.60" ybr="220.55" />
+  </image>
+  <image id="169" name="breeze_r_0043.png" width="416" height="416">
+    <box label="enemy" xtl="194.07" ytl="205.92" xbr="201.04" ybr="225.08" />
+    <box label="planted spike" xtl="197.56" ytl="216.02" xbr="201.74" ybr="225.43" />
+  </image>
+  <image id="170" name="breeze_r_0044.png" width="416" height="416">
+    <box label="enemy" xtl="199.99" ytl="196.16" xbr="211.84" ybr="232.40" />
+    <box label="planted spike" xtl="201.00" ytl="228.91" xbr="211.84" ybr="255.04" />
+  </image>
+  <image id="171" name="breeze_r_0045.png" width="416" height="416">
+    <box label="enemy" xtl="161.32" ytl="190.24" xbr="173.86" ybr="232.75" />
+    <box label="planted spike" xtl="206.61" ytl="217.07" xbr="216.37" ybr="242.15" />
+  </image>
+  <image id="172" name="breeze_r_0046.png" width="416" height="416">
+    <box label="planted spike" xtl="309.05" ytl="219.16" xbr="321.24" ybr="250.51" />
+    <box label="enemy" xtl="213.93" ytl="189.89" xbr="226.13" ybr="233.79" />
+  </image>
+  <image id="173" name="breeze_r_0047.png" width="416" height="416" />
+  <image id="174" name="breeze_r_0048.png" width="416" height="416">
+    <box label="planted spike" xtl="103.83" ytl="258.53" xbr="114.63" ybr="284.66" />
+  </image>
+  <image id="175" name="breeze_r_0049.png" width="416" height="416">
+    <box label="planted spike" xtl="206.61" ytl="218.81" xbr="214.98" ybr="240.06" />
+  </image>
+  <image id="176" name="breeze_r_0050.png" width="416" height="416">
+    <box label="planted spike" xtl="75.26" ytl="244.94" xbr="88.85" ybr="273.16" />
+    <box label="enemy" xtl="58.19" ytl="200.34" xbr="71.78" ybr="241.46" />
+  </image>
+  <image id="177" name="breeze_r_0051.png" width="416" height="416">
+    <box label="enemy" xtl="185.01" ytl="204.87" xbr="195.12" ybr="233.44" />
+    <box label="planted spike" xtl="152.26" ytl="235.88" xbr="161.67" ybr="258.53" />
+  </image>
+  <image id="178" name="breeze_r_0052.png" width="416" height="416">
+    <box label="planted spike" xtl="337.62" ytl="247.38" xbr="349.46" ybr="276.64" />
+    <box label="enemy" xtl="362.70" ytl="215.67" xbr="374.90" ybr="250.86" />
+  </image>
+  <image id="179" name="breeze_r_0053.png" width="416" height="416">
+    <box label="planted spike" xtl="356.78" ytl="267.59" xbr="370.72" ybr="300.68" />
+  </image>
+  <image id="180" name="breeze_r_0054.png" width="416" height="416">
+    <box label="planted spike" xtl="204.18" ytl="251.56" xbr="213.58" ybr="274.21" />
+    <box label="enemy" xtl="262.71" ytl="221.60" xbr="275.25" ybr="262.01" />
+  </image>
+  <image id="181" name="breeze_r_0055.png" width="416" height="416">
+    <box label="planted spike" xtl="171.08" ytl="221.60" xbr="178.74" ybr="245.29" />
+    <box label="enemy" xtl="200.69" ytl="193.03" xbr="212.19" ybr="236.58" />
+  </image>
+  <image id="182" name="breeze_r_0056.png" width="416" height="416">
+    <box label="teammate" xtl="193.72" ytl="192.68" xbr="203.13" ybr="224.38" />
+  </image>
+  <image id="183" name="breeze_r_0057.png" width="416" height="416">
+    <box label="teammate" xtl="199.99" ytl="185.01" xbr="210.80" ybr="230.65" />
+  </image>
+  <image id="184" name="breeze_r_0058.png" width="416" height="416">
+    <box label="teammate" xtl="182.92" ytl="195.12" xbr="194.77" ybr="251.21" />
+  </image>
+  <image id="185" name="breeze_r_0059.png" width="416" height="416">
+    <box label="teammate" xtl="197.21" ytl="196.86" xbr="205.57" ybr="221.94" />
+  </image>
+  <image id="186" name="breeze_r_0060.png" width="416" height="416">
+    <box label="teammate" xtl="177.00" ytl="187.45" xbr="189.89" ybr="222.29" />
+  </image>
+  <image id="187" name="breeze_r_0061.png" width="416" height="416">
+    <box label="teammate" xtl="174.56" ytl="186.06" xbr="186.41" ybr="224.03" />
+  </image>
+  <image id="188" name="breeze_r_0062.png" width="416" height="416">
+    <box label="teammate" xtl="331.69" ytl="162.37" xbr="347.37" ybr="219.16" />
+  </image>
+  <image id="189" name="breeze_r_0063.png" width="416" height="416">
+    <box label="teammate" xtl="256.80" ytl="195.46" xbr="272.46" ybr="248.07" />
+  </image>
+  <image id="190" name="breeze_r_0064.png" width="416" height="416">
+    <box label="teammate" xtl="60.98" ytl="203.83" xbr="84.32" ybr="284.31" />
+  </image>
+  <image id="191" name="breeze_r_0065.png" width="416" height="416">
+    <box label="teammate" xtl="0.00" ytl="196.51" xbr="28.93" ybr="302.08" />
+  </image>
+  <image id="192" name="fracture_r_0001.png" width="416" height="416">
+    <box label="dropped spike" xtl="201.39" ytl="232.40" xbr="212.19" ybr="242.50" />
+    <box label="enemy" xtl="205.22" ytl="205.92" xbr="212.54" ybr="222.99" />
+  </image>
+  <image id="193" name="fracture_r_0002.png" width="416" height="416">
+    <box label="enemy" xtl="208.36" ytl="205.22" xbr="215.32" ybr="228.56" />
+    <box label="dropped spike" xtl="202.43" ytl="229.61" xbr="209.75" ybr="238.67" />
+  </image>
+  <image id="194" name="fracture_r_0003.png" width="416" height="416" />
+  <image id="195" name="fracture_r_0004.png" width="416" height="416">
+    <box label="enemy" xtl="227.52" ytl="192.33" xbr="242.50" ybr="255.74" />
+    <box label="dropped spike" xtl="207.31" ytl="241.80" xbr="222.64" ybr="268.28" />
+  </image>
+  <image id="196" name="fracture_r_0005.png" width="416" height="416">
+    <box label="enemy" xtl="194.77" ytl="193.38" xbr="218.81" ybr="282.92" />
+    <box label="dropped spike" xtl="49.13" ytl="278.39" xbr="78.40" ybr="311.49" />
+  </image>
+  <image id="197" name="fracture_r_0006.png" width="416" height="416">
+    <box label="dropped spike" xtl="194.07" ytl="240.76" xbr="213.23" ybr="265.84" />
+  </image>
+  <image id="198" name="fracture_r_0007.png" width="416" height="416">
+    <box label="dropped spike" xtl="115.68" ytl="258.53" xbr="132.75" ybr="281.17" />
+    <box label="enemy" xtl="186.06" ytl="201.04" xbr="213.93" ybr="282.92" />
+  </image>
+  <image id="199" name="fracture_r_0008.png" width="416" height="416">
+    <box label="planted spike" xtl="199.65" ytl="217.07" xbr="206.61" ybr="225.78" />
+    <box label="enemy" xtl="198.95" ytl="202.78" xbr="206.27" ybr="221.94" />
+  </image>
+  <image id="200" name="fracture_r_0009.png" width="416" height="416">
+    <box label="planted spike" xtl="200.34" ytl="215.67" xbr="205.57" ybr="225.78" />
+    <box label="enemy" xtl="222.29" ytl="200.69" xbr="229.61" ybr="222.64" />
+  </image>
+  <image id="201" name="fracture_r_0010.png" width="416" height="416">
+    <box label="planted spike" xtl="203.50" ytl="216.00" xbr="208.36" ybr="226.82" />
+  </image>
+  <image id="202" name="fracture_r_0011.png" width="416" height="416">
+    <box label="enemy" xtl="198.60" ytl="204.87" xbr="207.31" ybr="225.43" />
+    <box label="planted spike" xtl="193.38" ytl="216.72" xbr="198.60" ybr="228.22" />
+  </image>
+  <image id="203" name="fracture_r_0012.png" width="416" height="416">
+    <box label="enemy" xtl="307.30" ytl="217.42" xbr="326.12" ybr="271.42" />
+    <box label="planted spike" xtl="204.18" ytl="222.29" xbr="211.49" ybr="236.23" />
+  </image>
+  <image id="204" name="fracture_r_0013.png" width="416" height="416" />
+  <image id="205" name="fracture_r_0014.png" width="416" height="416" />
+  <image id="206" name="fracture_r_0015.png" width="416" height="416">
+    <box label="planted spike" xtl="199.99" ytl="217.76" xbr="205.92" ybr="229.61" />
+  </image>
+  <image id="207" name="fracture_r_0016.png" width="416" height="416">
+    <box label="planted spike" xtl="179.44" ytl="213.58" xbr="184.32" ybr="223.69" />
+  </image>
+  <image id="208" name="fracture_r_0017.png" width="416" height="416">
+    <box label="planted spike" xtl="199.65" ytl="221.25" xbr="203.83" ybr="232.05" />
+  </image>
+  <image id="209" name="fracture_r_0018.png" width="416" height="416">
+    <box label="planted spike" xtl="222.64" ytl="224.38" xbr="231.00" ybr="239.71" />
+    <box label="enemy" xtl="201.39" ytl="208.01" xbr="213.23" ybr="236.93" />
+  </image>
+  <image id="210" name="fracture_r_0019.png" width="416" height="416">
+    <box label="enemy" xtl="195.81" ytl="203.48" xbr="208.36" ybr="235.88" />
+    <box label="planted spike" xtl="228.56" ytl="220.55" xbr="239.02" ybr="239.02" />
+  </image>
+  <image id="211" name="fracture_r_0020.png" width="416" height="416">
+    <box label="enemy" xtl="164.46" ytl="202.43" xbr="177.35" ybr="241.80" />
+    <box label="planted spike" xtl="214.63" ytl="221.25" xbr="222.64" ybr="239.36" />
+  </image>
+  <image id="212" name="fracture_r_0021.png" width="416" height="416">
+    <box label="enemy" xtl="209.05" ytl="203.83" xbr="216.02" ybr="218.11" />
+  </image>
+  <image id="213" name="fracture_r_0022.png" width="416" height="416">
+    <box label="enemy" xtl="200.34" ytl="194.42" xbr="210.45" ybr="226.13" />
+  </image>
+  <image id="214" name="fracture_r_0023.png" width="416" height="416">
+    <box label="enemy" xtl="164.11" ytl="139.02" xbr="182.92" ybr="190.94" />
+    <box label="dropped spike" xtl="197.21" ytl="251.21" xbr="220.90" ybr="281.52" />
+  </image>
+  <image id="215" name="fracture_r_0024.png" width="416" height="416">
+    <box label="dropped spike" xtl="166.55" ytl="241.11" xbr="180.83" ybr="255.39" />
+    <box label="enemy" xtl="255.04" ytl="200.69" xbr="271.07" ybr="241.80" />
+  </image>
+  <image id="216" name="fracture_r_0025.png" width="416" height="416">
+    <box label="dropped spike" xtl="229.61" ytl="268.98" xbr="244.24" ybr="284.66" />
+    <box label="enemy" xtl="109.76" ytl="181.53" xbr="125.44" ybr="233.79" />
+  </image>
+  <image id="217" name="fracture_r_0026.png" width="416" height="416">
+    <box label="enemy" xtl="142.51" ytl="205.57" xbr="167.59" ybr="278.04" />
+  </image>
+  <image id="218" name="fracture_r_0027.png" width="416" height="416" />
+  <image id="219" name="fracture_r_0028.png" width="416" height="416">
+    <box label="dropped spike" xtl="195.47" ytl="220.20" xbr="205.22" ybr="233.79" />
+    <box label="enemy" xtl="263.75" ytl="179.09" xbr="282.57" ybr="237.97" />
+  </image>
+  <image id="220" name="fracture_r_0029.png" width="416" height="416">
+    <box label="dropped spike" xtl="205.57" ytl="216.02" xbr="213.58" ybr="224.73" />
+    <box label="enemy" xtl="254.35" ytl="191.98" xbr="265.50" ybr="222.64" />
+  </image>
+  <image id="221" name="fracture_r_0030.png" width="416" height="416">
+    <box label="enemy" xtl="166.20" ytl="199.65" xbr="175.95" ybr="223.34" />
+  </image>
+  <image id="222" name="fracture_r_0031.png" width="416" height="416">
+    <box label="enemy" xtl="172.12" ytl="201.04" xbr="181.88" ybr="222.99" />
+  </image>
+  <image id="223" name="fracture_r_0032.png" width="416" height="416">
+    <box label="enemy" xtl="125.09" ytl="185.01" xbr="133.80" ybr="214.63" />
+  </image>
+  <image id="224" name="fracture_r_0033.png" width="416" height="416">
+    <box label="planted spike" xtl="199.65" ytl="211.49" xbr="207.31" ybr="222.64" />
+    <box label="enemy" xtl="200.34" ytl="194.42" xbr="210.80" ybr="221.60" />
+  </image>
+  <image id="225" name="fracture_r_0034.png" width="416" height="416">
+    <box label="planted spike" xtl="168.64" ytl="210.10" xbr="177.35" ybr="223.69" />
+  </image>
+  <image id="226" name="fracture_r_0035.png" width="416" height="416">
+    <box label="planted spike" xtl="141.81" ytl="212.89" xbr="153.66" ybr="228.56" />
+    <box label="enemy" xtl="192.68" ytl="199.99" xbr="203.83" ybr="227.52" />
+  </image>
+  <image id="227" name="fracture_r_0036.png" width="416" height="416">
+    <box label="enemy" xtl="222.99" ytl="168.99" xbr="240.06" ybr="232.75" />
+    <box label="planted spike" xtl="185.71" ytl="218.46" xbr="194.77" ybr="231.35" />
+  </image>
+  <image id="228" name="fracture_r_0037.png" width="416" height="416">
+    <box label="enemy" xtl="0.00" ytl="209.05" xbr="13.60" ybr="273.51" />
+  </image>
+  <image id="229" name="fracture_r_0038.png" width="416" height="416">
+    <box label="planted spike" xtl="205.92" ytl="209.75" xbr="211.84" ybr="221.25" />
+  </image>
+  <image id="230" name="fracture_r_0039.png" width="416" height="416">
+    <box label="enemy" xtl="114.63" ytl="220.55" xbr="127.18" ybr="258.18" />
+    <box label="planted spike" xtl="218.21" ytl="208.60" xbr="226.23" ybr="220.10" />
+  </image>
+  <image id="231" name="fracture_r_0040.png" width="416" height="416">
+    <box label="planted spike" xtl="234.49" ytl="203.48" xbr="241.11" ybr="218.11" />
+    <box label="enemy" xtl="111.10" ytl="218.81" xbr="127.87" ybr="257.48" />
+  </image>
+  <image id="232" name="fracture_r_0041.png" width="416" height="416">
+    <box label="planted spike" xtl="179.44" ytl="202.09" xbr="186.76" ybr="214.63" />
+  </image>
+  <image id="233" name="fracture_r_0042.png" width="416" height="416">
+    <box label="planted spike" xtl="181.18" ytl="232.05" xbr="190.59" ybr="257.48" />
+  </image>
+  <image id="234" name="fracture_r_0043.png" width="416" height="416">
+    <box label="planted spike" xtl="119.16" ytl="252.26" xbr="141.46" ybr="313.23" />
+  </image>
+  <image id="235" name="fracture_r_0044.png" width="416" height="416" />
+  <image id="236" name="fracture_r_0045.png" width="416" height="416" />
+  <image id="237" name="fracture_r_0046.png" width="416" height="416">
+    <box label="planted spike" xtl="270.02" ytl="245.29" xbr="279.43" ybr="263.75" />
+    <box label="enemy" xtl="213.58" ytl="191.28" xbr="226.47" ybr="232.40" />
+  </image>
+  <image id="238" name="fracture_r_0047.png" width="416" height="416">
+    <box label="enemy" xtl="177.00" ytl="165.85" xbr="190.24" ybr="206.27" />
+    <box label="planted spike" xtl="165.85" ytl="235.88" xbr="181.88" ybr="274.90" />
+  </image>
+  <image id="239" name="fracture_r_0048.png" width="416" height="416">
+    <box label="enemy" xtl="204.18" ytl="171.08" xbr="216.37" ybr="217.07" />
+    <box label="planted spike" xtl="135.19" ytl="232.05" xbr="157.14" ybr="290.58" />
+  </image>
+  <image id="240" name="fracture_r_0049.png" width="416" height="416">
+    <box label="teammate" xtl="180.83" ytl="199.65" xbr="195.47" ybr="244.94" />
+  </image>
+  <image id="241" name="fracture_r_0050.png" width="416" height="416">
+    <box label="teammate" xtl="203.15" ytl="187.80" xbr="218.11" ybr="222.99" />
+  </image>
+  <image id="242" name="fracture_r_0051.png" width="416" height="416">
+    <box label="teammate" xtl="215.32" ytl="203.13" xbr="222.99" ybr="224.38" />
+  </image>
+  <image id="243" name="fracture_r_0052.png" width="416" height="416">
+    <box label="teammate" xtl="183.97" ytl="204.52" xbr="196.51" ybr="243.20" />
+  </image>
+  <image id="244" name="fracture_r_0053.png" width="416" height="416" />
+  <image id="245" name="fracture_r_0054.png" width="416" height="416">
+    <box label="teammate" xtl="176.30" ytl="170.73" xbr="194.77" ybr="218.11" />
+  </image>
+  <image id="246" name="fracture_r_0055.png" width="416" height="416">
+    <box label="teammate" xtl="217.42" ytl="191.63" xbr="227.87" ybr="232.05" />
+  </image>
+  <image id="247" name="fracture_r_0056.png" width="416" height="416">
+    <box label="teammate" xtl="169.68" ytl="196.16" xbr="180.83" ybr="232.75" />
+  </image>
+  <image id="248" name="fracture_r_0057.png" width="416" height="416">
+    <box label="teammate" xtl="180.48" ytl="202.78" xbr="190.59" ybr="243.55" />
+  </image>
+  <image id="249" name="samp.png" width="416" height="416">
+    <box label="teammate" xtl="175.51" ytl="196.72" xbr="191.47" ybr="267.45" />
+    <box label="teammate" xtl="254.31" ytl="200.58" xbr="262.21" ybr="236.87" />
+    <box label="teammate" xtl="271.96" ytl="202.09" xbr="278.17" ybr="234.52" />
+  </image>
+  <image id="250" name="teammate_1.png" width="416" height="416">
+    <box label="teammate" xtl="142.48" ytl="222.86" xbr="150.88" ybr="252.26" />
+    <box label="teammate" xtl="233.60" ytl="225.86" xbr="240.60" ybr="268.96" />
+  </image>
+  <image id="251" name="teammate_10.png" width="416" height="416">
+    <box label="enemy" xtl="203.82" ytl="207.18" xbr="211.62" ybr="224.68" />
+    <box label="teammate" xtl="79.73" ytl="218.68" xbr="84.33" ybr="231.48" />
+  </image>
+  <image id="252" name="teammate_11.png" width="416" height="416">
+    <box label="enemy" xtl="184.06" ytl="207.76" xbr="196.16" ybr="239.56" />
+  </image>
+  <image id="253" name="teammate_2.png" width="416" height="416">
+    <box label="teammate" xtl="160.37" ytl="226.57" xbr="178.27" ybr="274.68" />
+  </image>
+  <image id="254" name="teammate_3.png" width="416" height="416">
+    <box label="teammate" xtl="172.17" ytl="200.73" xbr="203.65" ybr="378.67" />
+  </image>
+  <image id="255" name="teammate_4.png" width="416" height="416">
+    <box label="teammate" xtl="120.16" ytl="199.09" xbr="138.86" ybr="263.09" />
+  </image>
+  <image id="256" name="teammate_5.png" width="416" height="416">
+    <box label="teammate" xtl="167.67" ytl="174.81" xbr="178.30" ybr="212.30" />
+  </image>
+  <image id="257" name="teammate_6.png" width="416" height="416" />
+  <image id="258" name="teammate_7.png" width="416" height="416">
+    <box label="teammate" xtl="145.02" ytl="217.69" xbr="149.22" ybr="231.19" />
+    <box label="teammate" xtl="155.79" ytl="195.55" xbr="179.26" ybr="299.86" />
+  </image>
+  <image id="259" name="teammate_8.png" width="416" height="416">
+    <box label="teammate" xtl="155.84" ytl="217.58" xbr="160.84" ybr="230.29" />
+    <box label="teammate" xtl="167.95" ytl="203.73" xbr="183.37" ybr="283.30" />
+  </image>
+  <image id="260" name="teammate_9.png" width="416" height="416">
+    <box label="teammate" xtl="130.03" ytl="192.91" xbr="132.67" ybr="197.95" />
+    <box label="teammate" xtl="114.91" ytl="194.35" xbr="147.78" ybr="312.39" />
+  </image>
+</annotations>

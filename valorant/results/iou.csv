@@ -1,0 +1,362 @@
+file,class,a,b,iou
+ascent_r_0005.png,dropped spike,0,0,0.327820220344261
+ascent_r_0006.png,dropped spike,0,0,0.34366135718961355
+ascent_r_0007.png,dropped spike,0,0,0.5506161865643743
+ascent_r_0008.png,dropped spike,0,0,0.3367403237420164
+ascent_r_0009.png,dropped spike,0,0,0.33573646030811644
+ascent_r_0010.png,dropped spike,0,0,0.43773840729878893
+ascent_r_0011.png,dropped spike,0,0,0.5645325426127431
+ascent_r_0012.png,dropped spike,0,0,0.6149567320996032
+ascent_r_0013.png,dropped spike,0,0,0.7213165354370835
+ascent_r_0033.png,dropped spike,0,0,0.18314738247454776
+ascent_r_0034.png,dropped spike,0,0,0.2884742829075092
+ascent_r_0035.png,dropped spike,0,0,0.3054302701591349
+ascent_r_0038.png,dropped spike,0,0,0.6066450469322803
+ascent_r_0040.png,dropped spike,0,0,0.2975903339879138
+ascent_r_0041.png,dropped spike,0,0,0.2616035552526588
+ascent_r_0042.png,dropped spike,0,0,0.6780457807102068
+bind_r_0003.png,dropped spike,0,0,0.5390692071689537
+bind_r_0004.png,dropped spike,0,0,0.7610343328490201
+bind_r_0005.png,dropped spike,0,0,0.5870126519122856
+bind_r_0007.png,dropped spike,0,0,0.8815789473684206
+bind_r_0008.png,dropped spike,0,0,0.8277171687083421
+bind_r_0009.png,dropped spike,0,0,0.8764937579277665
+bind_r_0025.png,dropped spike,0,0,0.4824349809218903
+bind_r_0026.png,dropped spike,0,0,0.7302854959259378
+bind_r_0027.png,dropped spike,0,0,0.7541223140947254
+bind_r_0028.png,dropped spike,0,0,0.865893204887196
+bind_r_0029.png,dropped spike,0,0,0.7161915730876268
+bind_r_0032.png,dropped spike,0,0,0.8380285542366371
+bind_r_0033.png,dropped spike,0,0,0.6703641978627222
+bind_r_0034.png,dropped spike,0,0,0.6876244726641989
+bind_r_0037.png,dropped spike,0,0,0.878656591099914
+bind_r_0038.png,dropped spike,0,0,0.8751309416624786
+bind_r_0039.png,dropped spike,0,0,0.8133810179868964
+bind_r_0040.png,dropped spike,0,0,0.842953299202159
+breeze_r_0006.png,dropped spike,0,0,0.4129971417975591
+breeze_r_0009.png,dropped spike,0,0,0.523236306442234
+breeze_r_0011.png,dropped spike,0,0,0.7755338586733413
+breeze_r_0012.png,dropped spike,0,0,0.7440159773875819
+breeze_r_0013.png,dropped spike,0,0,0.636644309592251
+breeze_r_0014.png,dropped spike,0,0,0.6575114440282993
+breeze_r_0015.png,dropped spike,0,0,0.7080481472740149
+breeze_r_0030.png,dropped spike,0,0,0.8419671261269865
+breeze_r_0031.png,dropped spike,0,0,0.7937945249339626
+breeze_r_0032.png,dropped spike,0,0,0.7236277461090148
+breeze_r_0033.png,dropped spike,0,0,0.8077104855741687
+breeze_r_0034.png,dropped spike,0,0,0.5187577639751548
+breeze_r_0035.png,dropped spike,0,0,0.500069491115609
+breeze_r_0036.png,dropped spike,0,0,0.38193730352263705
+breeze_r_0037.png,dropped spike,0,0,0.8049067084460872
+breeze_r_0038.png,dropped spike,0,0,0.762118480913316
+fracture_r_0001.png,dropped spike,0,0,0.44169416941693995
+fracture_r_0002.png,dropped spike,0,0,0.6667752325118526
+fracture_r_0004.png,dropped spike,0,0,0.8585903390532609
+fracture_r_0005.png,dropped spike,0,0,0.8916717672838662
+fracture_r_0006.png,dropped spike,0,0,0.8976894522699171
+fracture_r_0007.png,dropped spike,0,0,0.7850018940922943
+fracture_r_0023.png,dropped spike,0,0,0.7857902524963126
+fracture_r_0024.png,dropped spike,0,0,0.5288816506994977
+fracture_r_0025.png,dropped spike,0,0,0.6847475832438235
+fracture_r_0028.png,dropped spike,0,0,0.8498796262292402
+fracture_r_0029.png,dropped spike,0,0,0.8652449981690673
+ascent_r_0001.png,enemy,0,0,0.6785850307510018
+ascent_r_0002.png,enemy,0,0,0.6970994772598196
+ascent_r_0004.png,enemy,0,0,0.5943058177878332
+ascent_r_0005.png,enemy,0,0,0.7461467644700497
+ascent_r_0006.png,enemy,0,0,0.7844988177975201
+ascent_r_0007.png,enemy,0,0,0.8287721599772183
+ascent_r_0011.png,enemy,0,0,0.852114244701409
+ascent_r_0012.png,enemy,0,0,0.7994069007937216
+ascent_r_0013.png,enemy,0,0,0.6965064419340349
+ascent_r_0014.png,enemy,0,0,0.8216043985002941
+ascent_r_0015.png,enemy,0,0,0.7100449775112456
+ascent_r_0016.png,enemy,0,0,0.5627007799547427
+ascent_r_0017.png,enemy,0,0,0.6711501031287229
+ascent_r_0019.png,enemy,0,0,0.7317242335968934
+ascent_r_0020.png,enemy,0,0,0.5367940661668219
+ascent_r_0021.png,enemy,0,0,0.690261474481862
+ascent_r_0022.png,enemy,0,0,0.7505913533872043
+ascent_r_0023.png,enemy,0,0,0.5770162224390533
+ascent_r_0024.png,enemy,0,0,0.8248569561419474
+ascent_r_0027.png,enemy,0,0,0.7174590711060272
+ascent_r_0029.png,enemy,0,0,0.5872567197259801
+ascent_r_0030.png,enemy,0,0,0.9006373295688308
+ascent_r_0031.png,enemy,0,0,0.7942715660345503
+ascent_r_0032.png,enemy,0,0,0.6739464386297295
+ascent_r_0033.png,enemy,0,0,0.5613566342380122
+ascent_r_0034.png,enemy,0,0,0.6367547766319314
+ascent_r_0035.png,enemy,0,0,0.611472049454611
+ascent_r_0036.png,enemy,0,0,0.838553277203585
+ascent_r_0039.png,enemy,0,0,0.3882512414631277
+ascent_r_0040.png,enemy,0,0,0.7820563575135216
+ascent_r_0041.png,enemy,0,0,0.6059703602478608
+ascent_r_0042.png,enemy,0,0,0.8067815084982801
+ascent_r_0044.png,enemy,0,0,0.9281616776136302
+ascent_r_0045.png,enemy,0,0,0.7215644562363638
+ascent_r_0046.png,enemy,0,0,0.92070633213562
+ascent_r_0047.png,enemy,0,0,0.8479200014166672
+ascent_r_0048.png,enemy,0,0,0.9010952535889218
+ascent_r_0049.png,enemy,0,0,0.890289851702255
+ascent_r_0050.png,enemy,0,0,0.7995597420060472
+ascent_r_0051.png,enemy,0,0,0.7278555335863527
+ascent_r_0052.png,enemy,0,0,0.7316842832344457
+ascent_r_0054.png,enemy,0,0,0.6670063695985861
+ascent_r_0055.png,enemy,0,0,0.7901052080396228
+ascent_r_0057.png,enemy,0,0,0.5758595218157431
+ascent_r_0058.png,enemy,0,0,0.8602144683569348
+bind_r_0001.png,enemy,0,0,0.7783404609451474
+bind_r_0002.png,enemy,0,0,0.7376880414925028
+bind_r_0003.png,enemy,0,0,0.7206791991127054
+bind_r_0004.png,enemy,0,0,0.6347842410429816
+bind_r_0005.png,enemy,0,0,0.8900286767396633
+bind_r_0006.png,enemy,0,0,0.8879036684798323
+bind_r_0007.png,enemy,0,0,0.8090351084764126
+bind_r_0008.png,enemy,0,0,0.737127351913942
+bind_r_0009.png,enemy,0,0,0.7469710534560081
+bind_r_0010.png,enemy,0,0,0.6670562698280179
+bind_r_0011.png,enemy,0,0,0.574118880265359
+bind_r_0012.png,enemy,0,0,0.4413048763367059
+bind_r_0013.png,enemy,0,0,0.6830999727334046
+bind_r_0015.png,enemy,0,0,0.8956090562858307
+bind_r_0016.png,enemy,0,0,0.7634519681644228
+bind_r_0017.png,enemy,0,0,0.6818953506070786
+bind_r_0018.png,enemy,0,0,0.7786164206201394
+bind_r_0019.png,enemy,0,0,0.8935556054165168
+bind_r_0020.png,enemy,0,0,0.762512446690587
+bind_r_0021.png,enemy,0,0,0.8174909758723327
+bind_r_0024.png,enemy,0,0,0.6534314075555225
+bind_r_0025.png,enemy,0,0,0.9257808727748743
+bind_r_0026.png,enemy,0,0,0.9353127619040877
+bind_r_0027.png,enemy,0,0,0.8984632609742093
+bind_r_0031.png,enemy,0,0,0.6964062787938492
+bind_r_0032.png,enemy,0,0,0.919431027355089
+bind_r_0033.png,enemy,0,0,0.8231631280117583
+bind_r_0035.png,enemy,0,0,0.7482645625835406
+bind_r_0036.png,enemy,0,0,0.9537047447717555
+bind_r_0037.png,enemy,0,0,0.8543315940743921
+bind_r_0040.png,enemy,0,0,0.790793816541941
+bind_r_0041.png,enemy,0,0,0.7909383849233467
+bind_r_0042.png,enemy,0,0,0.6744909991545808
+bind_r_0043.png,enemy,0,0,0.8284875921191175
+bind_r_0044.png,enemy,0,0,0.6705591473661785
+bind_r_0045.png,enemy,0,0,0.832461069583012
+bind_r_0046.png,enemy,0,0,0.5105259232983174
+bind_r_0047.png,enemy,0,0,0.7467457718038231
+bind_r_0049.png,enemy,0,0,0.7768289136239872
+bind_r_0050.png,enemy,0,0,0.7861887271130557
+breeze_r_0001.png,enemy,0,0,0.6195108755134172
+breeze_r_0002.png,enemy,0,0,0.5580273732356171
+breeze_r_0003.png,enemy,0,0,0.5922317360525965
+breeze_r_0007.png,enemy,0,0,0.8667134612644025
+breeze_r_0008.png,enemy,0,0,0.8496410934983731
+breeze_r_0009.png,enemy,0,0,0.9651644303523171
+breeze_r_0010.png,enemy,0,0,0.8617754384659736
+breeze_r_0011.png,enemy,0,0,0.8405419031173708
+breeze_r_0012.png,enemy,0,0,0.794191471580239
+breeze_r_0013.png,enemy,0,0,0.8013575935755719
+breeze_r_0014.png,enemy,0,0,0.6543820001490037
+breeze_r_0015.png,enemy,0,0,0.7930581265269073
+breeze_r_0016.png,enemy,0,0,0.8723748647688873
+breeze_r_0017.png,enemy,0,0,0.8902157687610256
+breeze_r_0021.png,enemy,0,0,0.8223215808473084
+breeze_r_0022.png,enemy,0,0,0.7985098714854979
+breeze_r_0023.png,enemy,0,0,0.8446680129043923
+breeze_r_0025.png,enemy,0,0,0.5946997444287104
+breeze_r_0026.png,enemy,0,0,0.6776879712534207
+breeze_r_0027.png,enemy,0,0,0.7616037882750318
+breeze_r_0028.png,enemy,0,0,0.9192886456908347
+breeze_r_0029.png,enemy,0,0,0.8019156421380191
+breeze_r_0030.png,enemy,0,0,0.9048076916842617
+breeze_r_0031.png,enemy,0,0,0.7115692901704725
+breeze_r_0032.png,enemy,0,0,0.8152978526899107
+breeze_r_0034.png,enemy,0,0,0.7045005150549993
+breeze_r_0035.png,enemy,0,0,0.6821103657179548
+breeze_r_0036.png,enemy,0,0,0.6782083467972493
+breeze_r_0037.png,enemy,0,0,0.7375152404886949
+breeze_r_0038.png,enemy,0,0,0.7031129161822737
+breeze_r_0039.png,enemy,0,0,0.7390012641873155
+breeze_r_0040.png,enemy,0,0,0.6294409793186722
+breeze_r_0041.png,enemy,0,0,0.6136100390982618
+breeze_r_0042.png,enemy,0,0,0.6689983603148468
+breeze_r_0043.png,enemy,0,0,0.8656891530354971
+breeze_r_0044.png,enemy,0,0,0.862015545287
+breeze_r_0045.png,enemy,0,0,0.8446359996731747
+breeze_r_0046.png,enemy,0,0,0.7206697798825281
+breeze_r_0050.png,enemy,0,0,0.9474327938071772
+breeze_r_0051.png,enemy,0,0,0.7873131263837989
+breeze_r_0052.png,enemy,0,0,0.7544995361302991
+breeze_r_0054.png,enemy,0,0,0.6809153544588975
+breeze_r_0055.png,enemy,0,0,0.7718754274770858
+fracture_r_0001.png,enemy,0,0,0.7569464729078423
+fracture_r_0002.png,enemy,0,0,0.7620343701335391
+fracture_r_0004.png,enemy,0,0,0.8473200817909524
+fracture_r_0005.png,enemy,0,0,0.8754618422226541
+fracture_r_0007.png,enemy,0,0,0.7154419034605235
+fracture_r_0008.png,enemy,0,0,0.6506896197679538
+fracture_r_0009.png,enemy,0,0,0.4422373414475698
+fracture_r_0011.png,enemy,0,0,0.8202030851429785
+fracture_r_0012.png,enemy,0,0,0.817491348248205
+fracture_r_0018.png,enemy,0,0,0.8572955926555329
+fracture_r_0019.png,enemy,0,0,0.8607053268407849
+fracture_r_0020.png,enemy,0,0,0.6219602444283154
+fracture_r_0021.png,enemy,0,0,0.6810767833688643
+fracture_r_0022.png,enemy,0,0,0.8389639950226078
+fracture_r_0023.png,enemy,0,0,0.8599239305737025
+fracture_r_0024.png,enemy,0,0,0.6375683940944484
+fracture_r_0025.png,enemy,0,0,0.8772087868152232
+fracture_r_0026.png,enemy,0,0,0.6217723696715819
+fracture_r_0028.png,enemy,0,0,0.7736560680705078
+fracture_r_0029.png,enemy,0,0,0.5965693650315944
+fracture_r_0030.png,enemy,0,0,0.6562197616650981
+fracture_r_0031.png,enemy,0,0,0.47168490234885563
+fracture_r_0032.png,enemy,0,0,0.6770841533496034
+fracture_r_0033.png,enemy,0,0,0.7179669000797751
+fracture_r_0035.png,enemy,0,0,0.8549861711189877
+fracture_r_0036.png,enemy,0,0,0.7232746701713157
+fracture_r_0037.png,enemy,0,0,0.8382136208501402
+fracture_r_0039.png,enemy,0,0,0.6521879529450626
+fracture_r_0040.png,enemy,0,0,0.7603057397330417
+fracture_r_0046.png,enemy,0,0,0.5822425914578006
+fracture_r_0047.png,enemy,0,0,0.7153680969315347
+fracture_r_0048.png,enemy,0,0,0.8250113579993229
+teammate_10.png,enemy,0,0,0.7846153846153849
+teammate_11.png,enemy,0,0,0.8795640060609025
+ascent_r_0021.png,planted spike,0,0,0.654284588940259
+ascent_r_0022.png,planted spike,0,0,0.3929411764705871
+ascent_r_0023.png,planted spike,0,0,0.4067056633763623
+ascent_r_0024.png,planted spike,0,0,0.6376195536663141
+ascent_r_0025.png,planted spike,0,0,0.7221672155180886
+ascent_r_0026.png,planted spike,0,0,0.7022928973821717
+ascent_r_0027.png,planted spike,0,0,0.9599278772667643
+ascent_r_0028.png,planted spike,0,0,0.8586378926150776
+ascent_r_0031.png,planted spike,0,0,0.7673930339936474
+ascent_r_0051.png,planted spike,0,0,0.776805485127152
+ascent_r_0052.png,planted spike,0,0,0.6635284288996365
+ascent_r_0053.png,planted spike,0,0,0.6574797586770428
+ascent_r_0054.png,planted spike,0,0,0.5723222919775549
+ascent_r_0055.png,planted spike,0,0,0.6065785633885037
+ascent_r_0056.png,planted spike,0,0,0.5146905106182805
+ascent_r_0057.png,planted spike,0,0,0.9072978079906504
+ascent_r_0058.png,planted spike,0,0,0.7070951101847809
+ascent_r_0059.png,planted spike,0,0,0.6690420846586724
+bind_r_0010.png,planted spike,0,0,0.6518522907274851
+bind_r_0011.png,planted spike,0,0,0.7998756926075965
+bind_r_0012.png,planted spike,0,0,0.8947085813230192
+bind_r_0013.png,planted spike,0,0,0.8650906505510172
+bind_r_0014.png,planted spike,0,0,0.7461913206667525
+bind_r_0015.png,planted spike,0,0,0.6999277267321816
+bind_r_0016.png,planted spike,0,0,0.7728845919527463
+bind_r_0017.png,planted spike,0,0,0.7839967597811447
+bind_r_0018.png,planted spike,0,0,0.8386184609726703
+bind_r_0019.png,planted spike,0,0,0.9030275145077173
+bind_r_0020.png,planted spike,0,0,0.932175262645736
+bind_r_0021.png,planted spike,0,0,0.8397487040776457
+bind_r_0042.png,planted spike,0,0,0.713733875436036
+bind_r_0043.png,planted spike,0,0,0.6644234591638896
+bind_r_0044.png,planted spike,0,0,0.5688622220159939
+bind_r_0045.png,planted spike,0,0,0.8698925004017497
+bind_r_0046.png,planted spike,0,0,0.8429027410691414
+bind_r_0047.png,planted spike,0,0,0.7024818066255424
+bind_r_0048.png,planted spike,0,0,0.8093149540517968
+bind_r_0049.png,planted spike,0,0,0.8145450603503481
+bind_r_0050.png,planted spike,0,0,0.8459436621592589
+breeze_r_0017.png,planted spike,0,0,0.7960160484268302
+breeze_r_0018.png,planted spike,0,0,0.766649720386375
+breeze_r_0020.png,planted spike,0,0,0.8676754142292241
+breeze_r_0021.png,planted spike,0,0,0.7116768271543719
+breeze_r_0022.png,planted spike,0,0,0.842177238020089
+breeze_r_0023.png,planted spike,0,0,0.42985337713323957
+breeze_r_0024.png,planted spike,0,0,0.859966121584396
+breeze_r_0025.png,planted spike,0,0,0.8008818523366399
+breeze_r_0026.png,planted spike,0,0,0.6348268592988449
+breeze_r_0027.png,planted spike,0,0,0.7748077627242734
+breeze_r_0041.png,planted spike,0,0,0.33380755977863563
+breeze_r_0042.png,planted spike,0,0,0.3880549279777638
+breeze_r_0043.png,planted spike,0,0,0.8218929651451039
+breeze_r_0044.png,planted spike,0,0,0.7541669139269191
+breeze_r_0045.png,planted spike,0,0,0.7755551088974296
+breeze_r_0046.png,planted spike,0,0,0.7854226953102657
+breeze_r_0048.png,planted spike,0,0,0.8730963941486442
+breeze_r_0049.png,planted spike,0,0,0.7150743099787694
+breeze_r_0050.png,planted spike,0,0,0.7456469407763011
+breeze_r_0051.png,planted spike,0,0,0.6381808933140983
+breeze_r_0052.png,planted spike,0,0,0.9423891156524435
+breeze_r_0053.png,planted spike,0,0,0.9125830128264837
+breeze_r_0054.png,planted spike,0,0,0.782619381383238
+breeze_r_0055.png,planted spike,0,0,0.8092825270142344
+fracture_r_0008.png,planted spike,0,0,0.5908044265224772
+fracture_r_0009.png,planted spike,0,0,0.6157884683396568
+fracture_r_0010.png,planted spike,0,0,0.6503731087834606
+fracture_r_0011.png,planted spike,0,0,0.6829918374146252
+fracture_r_0012.png,planted spike,0,0,0.6083714203176941
+fracture_r_0015.png,planted spike,0,0,0.5771981130061711
+fracture_r_0016.png,planted spike,0,0,0.6599536248804143
+fracture_r_0017.png,planted spike,0,0,0.6897241103558593
+fracture_r_0018.png,planted spike,0,0,0.44866322941919623
+fracture_r_0019.png,planted spike,0,0,0.486966099747303
+fracture_r_0020.png,planted spike,0,0,0.6816506975336587
+fracture_r_0033.png,planted spike,0,0,0.49456146307766313
+fracture_r_0034.png,planted spike,0,0,0.6494047123470151
+fracture_r_0035.png,planted spike,0,0,0.4245797419886423
+fracture_r_0036.png,planted spike,0,0,0.5650888976154042
+fracture_r_0038.png,planted spike,0,0,0.5270270270270258
+fracture_r_0039.png,planted spike,0,0,0.48487476959774284
+fracture_r_0040.png,planted spike,0,0,0.4308698139195805
+fracture_r_0041.png,planted spike,0,0,0.5141585162226524
+fracture_r_0042.png,planted spike,0,0,0.959863131642647
+fracture_r_0043.png,planted spike,0,0,0.9188294471073385
+fracture_r_0047.png,planted spike,0,0,0.7887215152933995
+fracture_r_0048.png,planted spike,0,0,0.8732281198050398
+ascent_r_0060.png,teammate,0,0,0.8710826394458375
+ascent_r_0061.png,teammate,0,0,0.7008691453404144
+ascent_r_0062.png,teammate,0,0,0.8065329557357321
+ascent_r_0063.png,teammate,0,0,0.6643356138691193
+ascent_r_0064.png,teammate,0,0,0.7344805373624665
+ascent_r_0065.png,teammate,0,0,0.7515175435980717
+ascent_r_0066.png,teammate,0,0,0.6991872856230726
+bind_r_0051.png,teammate,0,0,0.8394486032377118
+bind_r_0052.png,teammate,0,0,0.7838057391266161
+bind_r_0053.png,teammate,0,0,0.7898162881527575
+bind_r_0054.png,teammate,0,0,0.6370419684798754
+bind_r_0055.png,teammate,0,0,0.8295336078633893
+bind_r_0056.png,teammate,0,0,0.8209375800529441
+bind_r_0057.png,teammate,0,0,0.7933933535544792
+bind_r_0058.png,teammate,0,0,0.8703439838624626
+bind_r_0059.png,teammate,0,0,0.5874177645811481
+bind_r_0060.png,teammate,0,0,0.9280867047426969
+bind_r_0061.png,teammate,0,0,0.8441466984938695
+breeze_r_0056.png,teammate,0,0,0.9261527928263299
+breeze_r_0057.png,teammate,0,0,0.8538415307659986
+breeze_r_0058.png,teammate,0,0,0.7668175902413984
+breeze_r_0059.png,teammate,0,0,0.7003656221992635
+breeze_r_0060.png,teammate,0,0,0.7891549442578595
+breeze_r_0061.png,teammate,0,0,0.6605710252036148
+breeze_r_0062.png,teammate,0,0,0.7680839418245538
+breeze_r_0063.png,teammate,0,0,0.8931822710189856
+breeze_r_0064.png,teammate,0,0,0.7746579648075557
+breeze_r_0065.png,teammate,0,0,0.9530034663446654
+fracture_r_0049.png,teammate,0,0,0.6062026503154543
+fracture_r_0050.png,teammate,0,0,0.6222903018449881
+fracture_r_0051.png,teammate,0,0,0.7330623514073161
+fracture_r_0052.png,teammate,0,0,0.618698055781875
+fracture_r_0054.png,teammate,0,0,0.8446951612634133
+fracture_r_0055.png,teammate,0,0,0.7318372400796409
+fracture_r_0056.png,teammate,0,0,0.5888545597378296
+fracture_r_0057.png,teammate,0,0,0.7487177471652865
+samp.png,teammate,0,0,0.738976497955584
+samp.png,teammate,1,1,0.8789097423497993
+samp.png,teammate,2,2,0.9514173146882627
+teammate_1.png,teammate,0,0,0.8924522189828308
+teammate_1.png,teammate,1,1,0.9353532979480463
+teammate_10.png,teammate,0,0,0.72888888888889
+teammate_2.png,teammate,0,0,0.7980284073220667
+teammate_3.png,teammate,0,0,0.8711791314285978
+teammate_4.png,teammate,0,0,0.8455143236639716
+teammate_5.png,teammate,0,0,0.9106933397568704
+teammate_7.png,teammate,0,0,0.9205955334987616
+teammate_7.png,teammate,1,1,0.9304498075837256
+teammate_8.png,teammate,0,1,0.818893047800211
+teammate_8.png,teammate,1,0,0.9327138499374228
+teammate_9.png,teammate,0,1,0.6536741859701413
+teammate_9.png,teammate,1,0,0.9763585900200873
